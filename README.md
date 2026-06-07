@@ -1,2 +1,3 @@
 # Alone
-This is my first Reposetry
+This is my first Git Reposetry.
+Author- Atul Kumar
